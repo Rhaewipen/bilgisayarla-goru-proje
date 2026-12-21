@@ -1,0 +1,3 @@
+Stockfish'i buraya koy (mobil uygulamanın analizi sunucuda çalışır).
+https://stockfishchess.org/download -> Windows (AVX2) zip'ini indir, aç, içindeki klasörü buraya kopyala.
+Masaüstü için masaustu/stockfish klasörüne koyduysan sunucu onu da bulur, ikinci kez koyman gerekmez.

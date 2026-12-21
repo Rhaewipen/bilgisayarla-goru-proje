@@ -1,0 +1,4 @@
+Stockfish'i https://stockfishchess.org/download adresinden indir (Windows x64 -> AVX2; bilgisayarın eskiyse
+listedeki daha uyumlu Windows sürümü). İnen zip'i AÇ ve içindeki klasörü buraya koy.
+Uygulama bu klasörde (alt klasörler dahil) adı "stockfish" ile başlayan .exe dosyasını kendisi bulur.
+Stockfish ücretsiz ve açık kaynaklıdır (GPLv3).

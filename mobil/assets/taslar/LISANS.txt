@@ -1,0 +1,3 @@
+Taş görselleri: "cburnett" taş seti - Colin M.L. Burnett
+Lisans: GPLv2 veya sonrası (https://www.gnu.org/licenses/gpl-2.0.txt)
+Kaynak: https://github.com/lichess-org/lila/tree/master/public/piece/cburnett (SVG -> 256 px PNG)

@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Satranç Görü",
+    "slug": "satranc-goru",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.satrancgoru.app",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true,
+          "NSAllowsLocalNetworking": true
+        },
+        "NSLocalNetworkUsageDescription": "Bilgisayarındaki satranç sunucusuna bağlanmak için yerel ağ erişimi gerekir."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#262421",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.satrancgoru.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Satranç tahtasının fotoğrafını çekmek için kamera gerekir.",
+          "photosPermission": "Galerideki satranç tahtası fotoğraflarını seçmek için gerekir.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "backgroundColor": "#262421"
+  }
+}

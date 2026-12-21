@@ -1,0 +1,3 @@
+Drive'daki satranc_proje/mobil_model_kendi klasörünün İÇİNDEKİ dosyaları buraya kopyala:
+  model_meta.json, pieces_kendi_nms.onnx, corners_uyum.onnx  (.tflite ve .py dosyaları gerekmez)
+Yeni bir model eğitildiğinde bu klasörün içeriğini yenisiyle değiştirip sunucuyu yeniden başlatman yeterli.

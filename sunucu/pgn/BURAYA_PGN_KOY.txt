@@ -1,0 +1,4 @@
+pgnmentor.com/files.html sayfasından istediğin dosyaları TEK TEK indirip buraya koy
+(oyuncular ve açılışlar .zip, etkinlikler .pgn olarak iner; zip'leri açman gerekmez).
+Sonra bu klasörün bir üstünde (sunucu klasöründe):  python pgn_veritabani.py
+Yeni dosya ekledikçe komutu tekrar çalıştır; yalnız yeni dosyalar işlenir. Sonra sunucuyu yeniden başlat.

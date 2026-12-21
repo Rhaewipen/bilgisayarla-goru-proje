@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Model dosyaları (büyük; Drive'dan ya da GitHub Releases'tan indirilir)
+*.onnx
+*.tflite
+*.pt
+
+# Maç veritabanı: PGN dosyaları ve oluşturulan dizin
+sunucu/pgn/*
+!sunucu/pgn/BURAYA_PGN_KOY.txt
+sunucu/pgn_dizin.sqlite*
+
+# Stockfish (ayrıca indirilir)
+sunucu/stockfish/*
+!sunucu/stockfish/BURAYA_STOCKFISH_KOY.txt
+masaustu/stockfish/*
+!masaustu/stockfish/BURAYA_STOCKFISH_KOY.txt
+
+# Kişisel ayarlar
+masaustu/ayarlar.json
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+desktop.ini
