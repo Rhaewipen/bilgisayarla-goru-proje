@@ -1,0 +1,1 @@
+# bilgisayarla-goru-proje
