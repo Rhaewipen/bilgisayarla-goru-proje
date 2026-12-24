@@ -1,0 +1,37 @@
+{
+ "pieces": {
+  "file": "pieces_kendi_nms.tflite",
+  "onnx": "pieces_kendi_nms.onnx",
+  "imgsz": 1024,
+  "head": "one2many + NMS",
+  "names": [
+   "white-pawn",
+   "white-knight",
+   "white-bishop",
+   "white-rook",
+   "white-queen",
+   "white-king",
+   "black-pawn",
+   "black-knight",
+   "black-bishop",
+   "black-rook",
+   "black-queen",
+   "black-king"
+  ],
+  "output": "[1,16,N] cx,cy,w,h + 12 sınıf skoru; güven > 0.05, sınıfa duyarlı NMS IoU 0.5, en fazla 300 kutu"
+ },
+ "corners": {
+  "file": "corners_uyum.tflite",
+  "onnx": "corners_uyum.onnx",
+  "imgsz": 640,
+  "head": "NMS'siz",
+  "output": "[1,300,6] x1,y1,x2,y2,score,0 (kutu merkezi = tahta köşesi)"
+ },
+ "input": "[1,3,S,S] float32 RGB 0-1, ortalanmış letterbox, dolgu 114",
+ "piece_conf": 0.1,
+ "board_conf": 0.25,
+ "foot_shift": 0.35,
+ "color_weight": 6.0,
+ "corner_data": "ChessReD + chessboarddetect_chessboard_corners_wwiv, chessreff_chessboard_corner_detection, egr_4402_capstone_design_chessboard_corn + samryan18 eğitim + 4000 sentetik",
+ "kendi_veri": "39 fotoğraf x 7"
+}
